@@ -11,7 +11,8 @@ This project contains the following concepts:
 * Displaying images (ImageIcon)
 
 After around three weeks of occasionally working on this project, I got it done to a mostly complete state.
-
+I understand that there are ways to improve the program for efficiency, and those changes may come in the future.
+However, as it is, the program works well enough.
 
 ## Getting Started
 
@@ -39,7 +40,8 @@ There are two files you could download depending on what Java IDE you have insta
 ...
 
 ## Version History
-...
+* 1.0
+  * Initial release
 
 ## Acknowledgments
 ...
